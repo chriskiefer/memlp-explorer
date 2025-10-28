@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/ck84/src/meml/memlp-explorer/build",
+  "command": "/usr/bin/g++  -I/home/ck84/src/meml/memlp-explorer -g -std=c++23 -Wall -Wextra -o CMakeFiles/MEMLPexplorer.dir/main.cpp.o -c /home/ck84/src/meml/memlp-explorer/main.cpp",
+  "file": "/home/ck84/src/meml/memlp-explorer/main.cpp",
+  "output": "CMakeFiles/MEMLPexplorer.dir/main.cpp.o"
+},
+{
+  "directory": "/home/ck84/src/meml/memlp-explorer/build",
+  "command": "/usr/bin/g++  -I/home/ck84/src/meml/memlp-explorer -g -std=c++23 -Wall -Wextra -o CMakeFiles/MEMLPexplorer.dir/memlp/Dataset.cpp.o -c /home/ck84/src/meml/memlp-explorer/memlp/Dataset.cpp",
+  "file": "/home/ck84/src/meml/memlp-explorer/memlp/Dataset.cpp",
+  "output": "CMakeFiles/MEMLPexplorer.dir/memlp/Dataset.cpp.o"
+},
+{
+  "directory": "/home/ck84/src/meml/memlp-explorer/build",
+  "command": "/usr/bin/g++  -I/home/ck84/src/meml/memlp-explorer -g -std=c++23 -Wall -Wextra -o CMakeFiles/MEMLPexplorer.dir/memlp/MLP.cpp.o -c /home/ck84/src/meml/memlp-explorer/memlp/MLP.cpp",
+  "file": "/home/ck84/src/meml/memlp-explorer/memlp/MLP.cpp",
+  "output": "CMakeFiles/MEMLPexplorer.dir/memlp/MLP.cpp.o"
+},
+{
+  "directory": "/home/ck84/src/meml/memlp-explorer/build",
+  "command": "/usr/bin/g++  -I/home/ck84/src/meml/memlp-explorer -g -std=c++23 -Wall -Wextra -o CMakeFiles/MEMLPexplorer.dir/memlp/Utils.cpp.o -c /home/ck84/src/meml/memlp-explorer/memlp/Utils.cpp",
+  "file": "/home/ck84/src/meml/memlp-explorer/memlp/Utils.cpp",
+  "output": "CMakeFiles/MEMLPexplorer.dir/memlp/Utils.cpp.o"
+}
+]
